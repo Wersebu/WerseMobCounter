@@ -1,0 +1,23 @@
+TICKING_MOBS: 20
+ACTIONS:
+  "1":
+    ENABLED: TRUE
+    CONDITION: "%wersemobscounter_test123_mobs_mythick_total% > 0"
+    TRY_EVERY: 20
+    COMMANDS_IF_TRUE:
+      - "say w regionie test123 jest wiecej niz 1 mob!"
+      - "say Test2"
+  "2":
+    ENABLED: FALSE
+    CONDITION: "%wersemobscounter_arena_mobs_vanilla% >= 5"
+    TRY_EVERY: 40
+    COMMANDS_IF_TRUE:
+      - "say Arena ma co najmniej 5 vanilla mobów!"
+
+
+#
+# Placeholdery dodane do PlaceholderAPI
+# %wersemobscounter_<world_guard_region_ID>_mobs_vanilla% -> Ilość wszystkich vanilla moby w regionie
+# %wersemobscounter_<world_guard_region_ID>_mobs_mythick_total% -> Ilość wszystkich MythicMobs w regionie
+# %wersemobscounter_<world_guard_region_ID>_mobs_total% -> Ilość wszystkich moby w regionie (Vanilla + MythicMobs)
+# %wersemobscounter_<world_guard_region_ID>_mobs_mythick_<ID_Moba_MythicMobs>% -> Ilość konkretnego rodzaju mythic Moba w regionie

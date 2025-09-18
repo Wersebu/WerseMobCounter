@@ -1,0 +1,8 @@
+name: WerseMobCounter
+version: '1.0-SNAPSHOT'
+main: werse.jarvis.werseMobCounter.WerseMobCounter
+api-version: '1.21'
+depend:
+  - MythicMobs
+  - WorldGuard
+  - PlaceholderAPI

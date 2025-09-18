@@ -1,0 +1,22 @@
+ACTIONS:
+  "1":
+    ENABLED: TRUE
+    CONDITION: "%wersemobscounter_test123_mobs_mythick_total% > 0"
+    TRY_EVERY: 20
+    COMMANDS_IF_TRUE:
+      - "say In region 'test123' there are mythic mobs!"
+      - "say Guys kill them fast to get some rewards!"
+  "2":
+    ENABLED: FALSE
+    CONDITION: "%wersemobscounter_arena_mobs_vanilla% >= 5"
+    TRY_EVERY: 40
+    COMMANDS_IF_TRUE:
+      - "say Guys in region 'arena' there are at least 5 vanilla mobs!"
+
+
+#
+# PlaceholderAPI placeholders:
+#  - %wersemobscounter_<WG_ID>_mobs_total% -> Returns how many mobs (vanilla or mythic mobs) are in region
+#  - %wersemobscounter_<WG_ID>_mobs_vanilla% -> Returns how many mobs (only vanilla mobs mythic mobs are not counting) are in region
+#  - %wersemobscounter_<WG_ID>_mobs_mythick_<MM_Mob_ID>% -> Returns how many mobs (only mythic mobs and only specify ID) are in region
+#  - %wersemobscounter_<WG_ID>_mobs_mythick_total% -> Returns how many mobs (only mythic mobs) are in region
